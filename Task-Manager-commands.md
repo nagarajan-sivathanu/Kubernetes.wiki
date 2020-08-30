@@ -1,21 +1,21 @@
    
    
-kubectl create -f D:\Technology\Kubernetes\taskmanager\postgres-deploy.yaml
-kubectl create -f D:\Technology\Kubernetes\taskmanager\springboot-deploy.yaml
-kubectl create -f D:\Technology\Kubernetes\taskmanager\angular-deploy.yaml
+* kubectl create -f D:\Technology\Kubernetes\taskmanager\postgres-deploy.yaml
+* kubectl create -f D:\Technology\Kubernetes\taskmanager\springboot-deploy.yaml
+* kubectl create -f D:\Technology\Kubernetes\taskmanager\angular-deploy.yaml
 
 
-kubectl create -f D:\Technology\Kubernetes\taskmanager\postgres-service.yaml
-kubectl create -f D:\Technology\Kubernetes\taskmanager\springboot-service.yaml
+* kubectl create -f D:\Technology\Kubernetes\taskmanager\postgres-service.yaml
+* kubectl create -f D:\Technology\Kubernetes\taskmanager\springboot-service.yaml
 
-kubectl create -f D:\Technology\Kubernetes\taskmanager\angular-service.yaml
+* kubectl create -f D:\Technology\Kubernetes\taskmanager\angular-service.yaml
 
 
-kubectl create -f D:\Technology\Kubernetes\taskmanager\postgres-pod.yaml
+* kubectl create -f D:\Technology\Kubernetes\taskmanager\postgres-pod.yaml
 
-kubectl create -f D:\Technology\Kubernetes\taskmanager\springboot-pod.yaml
+* kubectl create -f D:\Technology\Kubernetes\taskmanager\springboot-pod.yaml
 
-kubectl create -f D:\Technology\Kubernetes\taskmanager\postgres-pod.yaml
+* kubectl create -f D:\Technology\Kubernetes\taskmanager\postgres-pod.yaml
 
 
 http://192.168.99.100:30007/api/tasks
